@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header: tên extension + toggle toàn cục -->
+  <div class="header">
+    <span class="title">Modify API</span>
+    <label class="switch">
+      <input type="checkbox" id="globalToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Danh sách rules -->
+  <div id="rulesList" class="rules-list"></div>
+
+  <!-- Footer buttons -->
+  <div class="footer">
+    <button id="btnReload" class="btn">Reload Config</button>
+    <button id="btnReset" class="btn">Reset Counters</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
