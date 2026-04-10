@@ -5,6 +5,32 @@
     {
       "name": "Remove CVV - Checkout Purchase",
       "enabled": true,
+      "urlPattern": "*://cart.secureserver.net/checkoutapi/v1/checkouts/nextgen_cart/purchase*",
+      "method": "POST",
+      "modifyRequestBody": [
+        {
+          "is_simple_match": false,
+          "string_match": ",\"cvv\":\"[^\"]*\"",
+          "string_replace": ""
+        }
+      ]
+    },
+    {
+      "name": "Remove CVV - Payment Profiles",
+      "enabled": true,
+      "urlPattern": "*://payment.api.secureserver.net/v1/paymentprofiles*",
+      "method": "POST",
+      "modifyRequestBody": [
+        {
+          "is_simple_match": false,
+          "string_match": ",\"cvv\":\"[^\"]*\"",
+          "string_replace": ""
+        }
+      ]
+    },
+    {
+      "name": "Remove CVV - Checkout Purchase",
+      "enabled": true,
       "urlPattern": "*://cart.godaddy.com/checkoutapi/v1/checkouts/nextgen_cart/purchase*",
       "method": "POST",
       "modifyRequestBody": [
